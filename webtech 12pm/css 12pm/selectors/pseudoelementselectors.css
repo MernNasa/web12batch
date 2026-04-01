@@ -1,0 +1,44 @@
+h1::after{
+    content: "💖";
+}
+h1::before{
+    content: "😍";
+}
+p::first-letter{
+    font-size: 40px;
+}
+p::first-line{
+    background-color: green;
+}
+p::selection{
+    background-color: red;
+    color: white;
+}
+
+li:nth-child(even)::marker{
+    color: red;
+    content: "💖.";
+}
+li:nth-child(odd)::marker{
+    color: red;
+    content: "💚.";
+}
+li:hover::marker{
+    content: "💔.";
+    font-size: 30px;
+}
+h2{
+    display: list-item;
+    counter-increment: h2;
+}
+h2::marker{
+    display: list-item;
+    content: counter(h2) ". ";
+    color: red;
+}
+body{
+    margin: 50px;
+}
+::placeholder{
+    color: red;
+}

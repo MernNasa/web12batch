@@ -1,0 +1,19 @@
+/* direct child selector  */
+/* div>span{
+    color: red;
+} */
+
+/* descendent selector  */
+/* div span{
+    color: red;
+} */
+
+/* Adjacent sibling selector  */
+/* div+span{
+    color: green;
+} */
+
+/* general sibling selector  */
+div~span{
+    color: red;
+}

@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+main{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightblue;
+    animation: bgchange 20s linear 0s infinite normal both;
+    background-position: center;
+    background-size: cover;
+    
+}
+.circle{
+    width: 100px;
+    height: 100px;
+    /* border: 2px dashed red; */
+    border-radius: 50%;
+    background-color: red;
+    animation: bouncy 2s linear 0s infinite normal both;
+    
+}
+audio{
+    /* display: none; */
+}
+
+/* @keyframes rotating {
+    0% {
+  transform: rotate(0deg);
+}
+100% {
+  transform: rotate(360deg);
+}
+} */
+
+
+@keyframes bouncy {
+    0%,100%{
+        transform: translate(0px);
+        
+    }
+    50%{
+        transform: translateY(-100px);
+    }
+}
+
+@keyframes bgchange {
+    0%{
+        background-image: url("https://cdn.pixabay.com/photo/2020/10/05/10/51/cat-5628953_1280.jpg");
+    }
+    50%{
+        background-image: url("https://cdn.pixabay.com/photo/2023/12/15/21/47/cat-8451431_1280.jpg");
+    }
+    100%{
+        background-image: url("https://cdn.pixabay.com/photo/2024/10/16/16/14/cat-9125207_1280.jpg");
+    }
+    
+}

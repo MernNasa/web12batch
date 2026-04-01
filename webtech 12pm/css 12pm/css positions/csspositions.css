@@ -1,0 +1,49 @@
+.para1{
+    background-color: yellow;
+    position: sticky;
+    top: 0px;
+}
+.para2{
+    background-color: green;
+}
+.para3{
+    background-color: skyblue;
+}
+.para4{
+    background-color: lightpink;
+}
+.circle{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border-radius: 50%;
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    width: 300px;
+    height: 150px;
+    background-color: blue;
+    position: relative;
+    left: 100px;
+    
+}
+
+.parent{
+    width: 400px;
+    height: 200px;
+    position: relative;
+    background-color: aqua;
+}
+.child{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    bottom: 0;
+    right: 50%;
+    background-color: green;
+}

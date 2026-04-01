@@ -1,0 +1,45 @@
+
+/* tagname selector  */
+/* h1{
+    color: red;
+} */
+
+
+/* id selector  */
+
+/* #sunadri{
+    color: red;
+}
+#leela{
+    color: green;
+} */
+
+/* class selector  */
+/* .even{
+    color: blue;
+}
+.odd{
+    color: red;
+}
+.bg{
+    background-color: aqua;
+} */
+
+/* grouping selector  */
+/* p,a,span{
+    color: pink;
+} */
+
+/* universal selector  */
+#love{
+    color: hotpink;
+}
+*{
+    color: red;
+}
+h1{
+    color: green;
+}
+.java{
+    color: gold;
+}
